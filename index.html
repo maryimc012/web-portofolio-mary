@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mary Immaculata | Exploration Geologist Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#211b0c",
+                        "primary-fixed": "#d5e3ff",
+                        "on-primary-fixed": "#001c3b",
+                        "tertiary-container": "#244021",
+                        "secondary-container": "#fdc39a",
+                        "inverse-surface": "#36301f",
+                        "surface-tint": "#465f86",
+                        "on-secondary-fixed": "#301400",
+                        "inverse-primary": "#aec8f4",
+                        "secondary": "#805533",
+                        "on-primary-container": "#8ba4cf",
+                        "surface-container-highest": "#ede1c9",
+                        "on-tertiary-container": "#8cac84",
+                        "secondary-fixed": "#ffdcc5",
+                        "primary-fixed-dim": "#aec8f4",
+                        "surface-bright": "#fff8f1",
+                        "inverse-on-surface": "#fcefd7",
+                        "background": "#fff8f1",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#032448",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "on-secondary-container": "#794e2e",
+                        "tertiary-fixed": "#caecc0",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#f3e7cf",
+                        "tertiary": "#0e2a0d",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "on-background": "#211b0c",
+                        "on-error": "#ffffff",
+                        "surface": "#fff8f1",
+                        "surface-variant": "#ede1c9",
+                        "on-secondary": "#ffffff",
+                        "outline": "#74777f",
+                        "on-surface-variant": "#43474e",
+                        "on-tertiary-fixed": "#052106",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#314e2d",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#e5d9c1",
+                        "outline-variant": "#c4c6cf",
+                        "surface-container-low": "#fff2da",
+                        "primary-container": "#1f3a5f",
+                        "on-primary-fixed-variant": "#2d476d",
+                        "surface-container": "#f9edd4",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#aed0a6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .topographic-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 80c20-10 40 10 60 0s40-30 60-10 40 20 60 10M0 120c30 10 50-20 80 0s60 30 90 0 30-20 30-20' stroke='%238B5E3C' stroke-opacity='0.05' fill='none'/%3E%3C/svg%3E");
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md topographic-bg selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" data-icon="landscape">landscape</span>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tighter text-primary dark:text-primary-fixed-dim">Mary Immaculata</h1>
+</div>
+<nav class="hidden md:flex gap-gutter">
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim font-bold relative after:content-[''] after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1.5 after:h-1.5 after:bg-tertiary-fixed-dim after:rounded-full" href="#explorer">Explorer</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-300" href="#geology">Geology</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-300" href="#education">Education</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-300" href="#skills">Skills</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+<button class="md:hidden text-primary" onclick="toggleDrawer()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- NavigationDrawer (Mobile) -->
+<div class="fixed inset-0 z-[100] pointer-events-none overflow-hidden" id="drawer">
+<div class="absolute inset-0 bg-black/20 opacity-0 transition-opacity duration-300" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<aside class="fixed right-0 top-0 h-full w-80 bg-surface-container translate-x-full transition-transform duration-300 shadow-xl flex flex-col pointer-events-auto" id="drawer-content">
+<div class="p-6 flex items-center gap-4 bg-surface-container-high border-b border-outline-variant/30">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="A professional yet warm headshot of a young woman with a focused, scientific gaze, wearing a practical outdoor field jacket. The background is a soft-focus mountain landscape at dawn, perfectly aligned with the Earthy Modern aesthetic of Sand and Forest Green tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6_dtgx-b1WC9e8WC_zF0W7qRWgoLUuo7bLFR-pFM6VZUcUocYa49KZYdrg4f82ozn6nD1gV85IPf29Q-8odlUdc-N-U8kwEGj0G_YYOJ3LsuYpvoJdRnFwc33fdhR2sFsqgdbheDKUFs5zCoqB5bWnjhetq9D-QSuDyW5vWVGMnLBlujIW2nWdol4nKznicj20zzP9GqO_Ns-jH_7GiRKlNK90doFIjnq9oOrmx6fuy5_BR_b6ZGI"/>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Mary Immaculata</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Aspiring Geologist</p>
+</div>
+</div>
+<nav class="flex-1 py-4">
+<a class="flex items-center gap-4 bg-tertiary-container text-on-tertiary-container rounded-full mx-2 my-1 px-4 py-3 scale-95 transition-transform" href="#explorer">
+<span class="material-symbols-outlined" data-icon="explore">explore</span> Explorer
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container-highest rounded-full mx-2 my-1 px-4 py-3 transition-all duration-200" href="#geology">
+<span class="material-symbols-outlined" data-icon="terrain">terrain</span> Geology
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container-highest rounded-full mx-2 my-1 px-4 py-3 transition-all duration-200" href="#education">
+<span class="material-symbols-outlined" data-icon="school">school</span> Education
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container-highest rounded-full mx-2 my-1 px-4 py-3 transition-all duration-200" href="#skills">
+<span class="material-symbols-outlined" data-icon="construction">construction</span> Skills
+                </a>
+<a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container-highest rounded-full mx-2 my-1 px-4 py-3 transition-all duration-200" href="#contact">
+<span class="material-symbols-outlined" data-icon="mail">mail</span> Contact
+                </a>
+</nav>
+</aside>
+</div>
+<!-- Main Content -->
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex flex-col justify-center px-margin-mobile md:px-margin-desktop py-unit-8 overflow-hidden" id="explorer">
+<div class="absolute inset-0 -z-10">
+<img class="w-full h-full object-cover opacity-20" data-alt="A majestic, high-contrast landscape of jagged mountain peaks and deep valleys under a clear, sharp sky. The photography captures the rugged textures of rock strata in shades of earth brown and deep slate. The lighting is crisp and professional, reflecting the scientific and precise nature of an exploration geologist's work." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjPEK7vfPGmUcKb9mU7lTJi6Naw8HAuJ3979wQt4ocQUweJH-wqYKqTs-6Avq-12oRSCnO1REywnG9kvIwNDGy_BMU4a4CO5qymAxUNkjJw03pahBh5p4363QRTysaTiLb6W52F6C51fahz2MrMlIOvGlRR7qGNozXQ8XC8pArLcUeKmSZQqXbaWqFDVtKj7Kxb3XKvgQGyQ_3G13eH03WYAv1WYGfLCtOHxqscd48U_EnfXqKYScc"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/50 to-surface"></div>
+</div>
+<div class="max-w-container-max mx-auto w-full">
+<div class="md:w-2/3">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-4">High School Student • HTML &amp; CSS Learner</p>
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Mary Immaculata</h2>
+<p class="font-headline-md text-headline-md text-on-surface-variant mb-12 border-l-4 border-secondary pl-6">Aspiring Exploration Geologist</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="px-8 py-4 bg-primary text-on-primary text-center font-bold transition-all hover:opacity-90" href="#geology">Explore My Journey</a>
+<a class="px-8 py-4 border border-secondary text-secondary text-center font-bold hover:bg-secondary/5 transition-all" href="#contact">Contact Me</a>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative group">
+<div class="absolute -inset-2 border border-secondary/20 translate-x-4 translate-y-4 -z-10 transition-transform group-hover:translate-x-6 group-hover:translate-y-6"></div>
+<img class="w-full aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-700 bg-surface-container-high" data-alt="A detailed close-up of a young woman's face, Mary Immaculata, with an expression of intellectual curiosity and professional calm. She is outdoors in a natural geological site, with soft natural lighting illuminating her features. The aesthetic is clean and modern, highlighting her as a serious student of science and technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd3Udun3vGVLlNpn-DB66Y4rch35D8UXpbGOyfAeKAg4WB91eb3a1rARtv60UxXBsGTneSc3fTEWVlbjA9YZGV8NyoN37DJ4dSctGpUQqB19s07sd74zCIe2dHhEE_5htGxiDQougTBvHjF9qA5KSfazZivhXJrT4pWxDWdKNObLxc14H-hcqtmBze2Rq6BonNbS67KcwyaJcRo1NlR833rLzEizgza59K7fVIcoktyFjP3DRvLTLE"/>
+</div>
+<div class="md:col-span-7">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">About Me</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        Hello! I’m Mary Immaculata, a high school student with a strong interest in Exploration Geology. I am passionate about understanding the Earth's history through its physical structures and mineral composition.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Currently, I am bridging the gap between field science and digital technology by mastering HTML and CSS. I believe that the future of geology lies in the intersection of traditional field work and sophisticated data visualization.
+                    </p>
+</div>
+</div>
+</section>
+<hr class="border-secondary/10 mx-margin-mobile md:mx-margin-desktop"/>
+<!-- Education Timeline -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="education">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-16 text-center">Academic Stratigraphy</h2>
+<div class="relative max-w-3xl mx-auto">
+<div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-secondary/30 -translate-x-1/2"></div>
+<!-- SDN -->
+<div class="relative mb-16 md:flex md:justify-end pr-0 md:pr-12">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 bg-secondary rounded-full -translate-x-1/2 mt-2 border-4 border-surface"></div>
+<div class="bg-surface-container-high p-8 border-l-2 border-secondary md:border-l-0 md:text-right">
+<span class="font-label-sm text-label-sm text-secondary mb-2 block">Primary Education</span>
+<h4 class="font-headline-md text-headline-md text-primary">SDN Maospati 3</h4>
+</div>
+</div>
+<!-- SMPN -->
+<div class="relative mb-16 md:flex md:justify-start pl-0 md:pl-12">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 bg-secondary rounded-full -translate-x-1/2 mt-2 border-4 border-surface"></div>
+<div class="bg-surface-container-high p-8 border-l-2 border-secondary">
+<span class="font-label-sm text-label-sm text-secondary mb-2 block">Junior High School</span>
+<h4 class="font-headline-md text-headline-md text-primary">SMPN 1 Maospati</h4>
+</div>
+</div>
+<!-- SMA -->
+<div class="relative md:flex md:justify-end pr-0 md:pr-12">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 bg-secondary rounded-full -translate-x-1/2 mt-2 border-4 border-surface"></div>
+<div class="bg-surface-container-high p-8 border-l-2 border-secondary md:border-l-0 md:text-right">
+<span class="font-label-sm text-label-sm text-secondary mb-2 block">Senior High School</span>
+<h4 class="font-headline-md text-headline-md text-primary">SMA Stella Duce 1</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Career Aspiration -->
+<section class="py-24 bg-primary text-on-primary" id="geology">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8">Career Aspiration</h2>
+<div class="max-w-3xl mx-auto space-y-6">
+<p class="font-body-lg text-body-lg opacity-90 leading-relaxed">
+                        My dream is to become an Exploration Geologist, specializing in identifying mineral deposits and energy resources. I aspire to work in challenging field environments, utilizing both hammer and code to map the world's hidden treasures.
+                    </p>
+<div class="flex flex-wrap justify-center gap-3 pt-8">
+<span class="px-4 py-2 bg-secondary text-white font-label-sm text-label-sm">Field Work</span>
+<span class="px-4 py-2 bg-secondary text-white font-label-sm text-label-sm">Seismic Analysis</span>
+<span class="px-4 py-2 bg-secondary text-white font-label-sm text-label-sm">Resource Mapping</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Journey Slideshow -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-12">Digital Excavation: HTML &amp; CSS</h2>
+<div class="relative group" id="slideshow-container">
+<div class="flex transition-transform duration-500 ease-out h-[400px] md:h-[500px]" id="slides-wrapper">
+<!-- Slide 1 -->
+<div class="min-w-full flex flex-col md:flex-row gap-8 items-center bg-surface-container-high p-8 md:p-12">
+<div class="w-full md:w-1/2 h-48 md:h-full bg-primary-container/20 flex items-center justify-center border border-secondary/20">
+<span class="material-symbols-outlined text-8xl text-secondary opacity-50" data-icon="code">code</span>
+</div>
+<div class="w-full md:w-1/2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">1. Intro to HTML</h3>
+<p class="text-on-surface-variant mb-6">Laying the bedrock of web development. Understanding how to structure information just like mapping geological layers.</p>
+<span class="font-label-sm text-label-sm text-secondary">COMPLETE • 100%</span>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="min-w-full flex flex-col md:flex-row gap-8 items-center bg-surface-container-high p-8 md:p-12">
+<div class="w-full md:w-1/2 h-48 md:h-full bg-primary-container/20 flex items-center justify-center border border-secondary/20">
+<span class="material-symbols-outlined text-8xl text-secondary opacity-50" data-icon="html">html</span>
+</div>
+<div class="w-full md:w-1/2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">2. HTML Elements</h3>
+<p class="text-on-surface-variant mb-6">Discovering the specific components that make up a web page, from semantic tags to rich media integration.</p>
+<span class="font-label-sm text-label-sm text-secondary">COMPLETE • 100%</span>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="min-w-full flex flex-col md:flex-row gap-8 items-center bg-surface-container-high p-8 md:p-12">
+<div class="w-full md:w-1/2 h-48 md:h-full bg-primary-container/20 flex items-center justify-center border border-secondary/20">
+<span class="material-symbols-outlined text-8xl text-secondary opacity-50" data-icon="palette">palette</span>
+</div>
+<div class="w-full md:w-1/2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">3. CSS Fundamentals</h3>
+<p class="text-on-surface-variant mb-6">Learning how to apply visual styles, colors, and typography to create a professional and readable scientific narrative.</p>
+<span class="font-label-sm text-label-sm text-secondary">COMPLETE • 100%</span>
+</div>
+</div>
+<!-- Slide 4 -->
+<div class="min-w-full flex flex-col md:flex-row gap-8 items-center bg-surface-container-high p-8 md:p-12">
+<div class="w-full md:w-1/2 h-48 md:h-full bg-primary-container/20 flex items-center justify-center border border-secondary/20">
+<span class="material-symbols-outlined text-8xl text-secondary opacity-50" data-icon="dashboard">dashboard</span>
+</div>
+<div class="w-full md:w-1/2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">4. CSS Layout</h3>
+<p class="text-on-surface-variant mb-6">Mastering Flexbox and Grid to organize complex data into clear, accessible visual hierarchies.</p>
+<span class="font-label-sm text-label-sm text-secondary">COMPLETE • 100%</span>
+</div>
+</div>
+<!-- Slide 5 -->
+<div class="min-w-full flex flex-col md:flex-row gap-8 items-center bg-surface-container-high p-8 md:p-12">
+<div class="w-full md:w-1/2 h-48 md:h-full bg-primary-container/20 flex items-center justify-center border border-secondary/20">
+<span class="material-symbols-outlined text-8xl text-secondary opacity-50" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div class="w-full md:w-1/2">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">5. Mini Projects</h3>
+<p class="text-on-surface-variant mb-6">Synthesizing all knowledge to build responsive portfolio sections and interactive data cards.</p>
+<span class="font-label-sm text-label-sm text-secondary">IN PROGRESS • 80%</span>
+</div>
+</div>
+</div>
+<!-- Controls -->
+<div class="absolute inset-y-0 flex items-center justify-between w-full px-4 pointer-events-none">
+<button class="pointer-events-auto w-12 h-12 bg-primary/80 text-white flex items-center justify-center hover:bg-primary transition-all shadow-lg" onclick="moveSlide(-1)">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="pointer-events-auto w-12 h-12 bg-primary/80 text-white flex items-center justify-center hover:bg-primary transition-all shadow-lg" onclick="moveSlide(1)">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<!-- Indicators -->
+<div class="flex justify-center gap-4 mt-8" id="slide-indicators">
+<div class="w-3 h-3 rounded-full bg-primary transition-all"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/30 transition-all"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/30 transition-all"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/30 transition-all"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/30 transition-all"></div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container" id="skills">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-16 text-center">Toolkit &amp; Competencies</h2>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Technical -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span> Technical Skills
+                        </h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-bold">HTML5</span>
+<span>95%</span>
+</div>
+<div class="w-full bg-outline-variant h-1.5">
+<div class="bg-primary h-full w-[95%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-bold">CSS3 / Tailwind</span>
+<span>85%</span>
+</div>
+<div class="w-full bg-outline-variant h-1.5">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-bold">Geological Field Mapping</span>
+<span>70%</span>
+</div>
+<div class="w-full bg-outline-variant h-1.5">
+<div class="bg-primary h-full w-[70%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Soft Skills -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="groups">groups</span> Soft Skills
+                        </h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface p-4 border-l-4 border-tertiary-container shadow-sm">
+<p class="font-bold">Effective Communication</p>
+</div>
+<div class="bg-surface p-4 border-l-4 border-tertiary-container shadow-sm">
+<p class="font-bold">Team Collaboration</p>
+</div>
+<div class="bg-surface p-4 border-l-4 border-tertiary-container shadow-sm">
+<p class="font-bold">Critical Thinking</p>
+</div>
+<div class="bg-surface p-4 border-l-4 border-tertiary-container shadow-sm">
+<p class="font-bold">Observational Precision</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="contact">
+<div class="bg-surface-container-high border border-secondary/10 p-12 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[200px]" data-icon="explore">explore</span>
+</div>
+<div class="relative z-10 grid md:grid-cols-2 gap-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Let's Connect</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+                            I am always open to discussing geology, web development, or potential research collaborations. Feel free to reach out through any of these channels.
+                        </p>
+<div class="space-y-4">
+<a class="flex items-center gap-4 text-on-surface hover:text-secondary transition-colors" href="mailto:contact@maryimma.com">
+<span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span>
+<span class="font-bold underline decoration-secondary/30">Email Me</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<a class="group flex items-center justify-between p-6 bg-surface border border-outline-variant hover:border-secondary transition-all" href="#">
+<span class="font-bold text-primary">Instagram</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between p-6 bg-surface border border-outline-variant hover:border-secondary transition-all" href="#">
+<span class="font-bold text-primary">GitHub</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between p-6 bg-surface border border-outline-variant hover:border-secondary transition-all" href="#">
+<span class="font-bold text-primary">LinkedIn</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-tertiary w-full py-unit-8 border-t border-on-primary/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter max-w-container-max mx-auto text-center md:text-left">
+<div>
+<p class="font-body-md text-body-md text-on-primary font-bold mb-2">Mary Immaculata</p>
+<p class="font-label-sm text-label-sm text-on-primary-fixed-variant">© 2026 Mary Immaculata. Grounded in Science, Built for Exploration.</p>
+</div>
+<nav class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-primary-fixed-variant hover:text-primary-fixed transition-colors" href="#">Technical Skills</a>
+<a class="font-label-sm text-label-sm text-on-primary-fixed-variant hover:text-primary-fixed transition-colors" href="#">Field Notes</a>
+<a class="font-label-sm text-label-sm text-on-primary-fixed-variant hover:text-primary-fixed transition-colors" href="#">GitHub</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Drawer Toggle
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const content = document.getElementById('drawer-content');
+            
+            const isOpen = !content.classList.contains('translate-x-full');
+            
+            if (isOpen) {
+                content.classList.add('translate-x-full');
+                overlay.classList.add('opacity-0');
+                setTimeout(() => drawer.classList.add('pointer-events-none'), 300);
+            } else {
+                drawer.classList.remove('pointer-events-none');
+                content.classList.remove('translate-x-full');
+                overlay.classList.remove('opacity-0');
+            }
+        }
+
+        // Slideshow Logic
+        let currentSlide = 0;
+        const totalSlides = 5;
+        const slidesWrapper = document.getElementById('slides-wrapper');
+        const indicators = document.getElementById('slide-indicators').children;
+
+        function moveSlide(direction) {
+            currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+            updateSlideshow();
+        }
+
+        function updateSlideshow() {
+            slidesWrapper.style.transform = `translateX(-${currentSlide * 100}%)`;
+            Array.from(indicators).forEach((ind, idx) => {
+                if (idx === currentSlide) {
+                    ind.classList.remove('bg-secondary/30');
+                    ind.classList.add('bg-primary');
+                } else {
+                    ind.classList.add('bg-secondary/30');
+                    ind.classList.remove('bg-primary');
+                }
+            });
+        }
+
+        // Close drawer on link click
+        document.querySelectorAll('#drawer-content a').forEach(link => {
+            link.addEventListener('click', toggleDrawer);
+        });
+    </script>
+</body></html>
